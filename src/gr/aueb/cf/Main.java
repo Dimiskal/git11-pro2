@@ -10,4 +10,8 @@ public class Main {
         sum = a + b;
         System.out.println("The sum is: " + sum);
     }
+
+    public static int sum(int a, int b) {
+        return a + b;
+    }
 }
