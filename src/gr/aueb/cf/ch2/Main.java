@@ -6,9 +6,6 @@ public class Main {
         int a = 5;
         int b = 10;
         int sum = 0;
-
-        sum = a + b;
-        System.out.println("The sum is: " + sum);
     }
 
     public static int sum(int a, int b) {
@@ -21,6 +18,11 @@ public class Main {
 
     public static int mul(int a, int b){
         return a + b;
+    }
+
+    public static int mod(int a, intb) {
+        if (b == 0) return 0;
+        return a % b
     }
 }
 
